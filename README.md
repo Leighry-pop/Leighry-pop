@@ -44,8 +44,9 @@ I am outgoing with the right people, though I am an introverted person at heart.
 | :--- | :--- | :--- | :--- |
 | **Midterm** | Lab Task 1 | 2D Array Operations | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/MidtermLabTask-2DimArray.pdf) |
 | **Midterm** | Lab Task 2 | 3D Array Processing | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/Midterm%20Lab%20Task%202%20-%203DimArray.pdf) |
+| **Midterm** | Lab Task 3 | Java Lab Task 3 | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/LabTask3.pdf) |
+| **Midterm** | Lab Task 4 | Java Lab Task 4 | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/LabTask4.pdf) |
 | **Finals** | *Coming Soon* | *In Progress* | [View Folder](https://github.com/Leighry-pop/JavaRepository-ITE102/tree/main/Laboratory%20Tasks/Final%20Lab%20Tasks) |
-
 ---
 
 ## 🎯 Goals
