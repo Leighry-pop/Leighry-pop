@@ -40,13 +40,46 @@ I am outgoing with the right people, though I am an introverted person at heart.
 
 ### **[ITE 102 — Java Laboratory Tasks](https://github.com/Leighry-pop/JavaRepository-ITE102)**
 
-| Term | Task | Topic | Link |
-| :--- | :--- | :--- | :--- |
-| **Midterm** | Lab Task 1 | 2D Array Operations | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/MidtermLabTask-2DimArray.pdf) |
-| **Midterm** | Lab Task 2 | 3D Array Processing | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/Midterm%20Lab%20Task%202%20-%203DimArray.pdf) |
-| **Midterm** | Lab Task 3 | Java Methods | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/LabTask3.pdf) |
-| **Midterm** | Lab Task 4 | Methods inside a Package & Recursion | [View File](https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/LabTask4.pdf) |
-| **Finals** | *Coming Soon* | *In Progress* | [View Folder](https://github.com/Leighry-pop/JavaRepository-ITE102/tree/main/Laboratory%20Tasks/Final%20Lab%20Tasks) |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Term</th>
+      <th align="left">Task</th>
+      <th align="left">Topic</th>
+      <th align="left">Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4"><b>Midterm</b></td>
+      <td>Lab Task 1</td>
+      <td>2D Array Operations</td>
+      <td><a href="https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/MidtermLabTask-2DimArray.pdf">View File</a></td>
+    </tr>
+    <tr>
+      <td>Lab Task 2</td>
+      <td>3D Array Processing</td>
+      <td><a href="https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/Midterm%20Lab%20Task%202%20-%203DimArray.pdf">View File</a></td>
+    </tr>
+    <tr>
+      <td>Lab Task 3</td>
+      <td>Java Methods</td>
+      <td><a href="https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/LabTask3.pdf">View File</a></td>
+    </tr>
+    <tr>
+      <td>Lab Task 4</td>
+      <td>Methods inside a Package &amp; Recursion</td>
+      <td><a href="https://github.com/Leighry-pop/JavaRepository-ITE102/blob/main/Laboratory%20Tasks/Midterm%20Lab%20Tasks/LabTask4.pdf">View File</a></td>
+    </tr>
+    <tr>
+      <td><b>Finals</b></td>
+      <td><i>Coming Soon</i></td>
+      <td><i>In Progress</i></td>
+      <td><a href="https://github.com/Leighry-pop/JavaRepository-ITE102/tree/main/Laboratory%20Tasks/Final%20Lab%20Tasks">View Folder</a></td>
+    </tr>
+  </tbody>
+</table>
+
 ---
 
 ## 🎯 Goals
@@ -57,7 +90,7 @@ I am outgoing with the right people, though I am an introverted person at heart.
 
 ---
 
-## 📊 Statatatastistics
+## 📊 Statistics
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Leighry-pop&theme=hacker&hide_border=true" alt="GitHub Streak" />
